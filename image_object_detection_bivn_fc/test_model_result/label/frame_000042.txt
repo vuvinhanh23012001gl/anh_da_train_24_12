@@ -1,0 +1,4 @@
+# frame_000042.png
+# Format: class_id class_name confidence x1 y1 x2 y2
+
+0 PCB 0.9996 707 375 1248 1095

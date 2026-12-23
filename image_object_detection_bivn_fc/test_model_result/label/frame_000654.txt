@@ -1,0 +1,4 @@
+# frame_000654.png
+# Format: class_id class_name confidence x1 y1 x2 y2
+
+1 Sheet 0.9986 681 358 1249 1102

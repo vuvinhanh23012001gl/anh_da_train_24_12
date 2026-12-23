@@ -1,0 +1,4 @@
+# frame_000836.png
+# Format: class_id class_name confidence x1 y1 x2 y2
+
+3 Dummy 0.9993 719 427 1259 1050

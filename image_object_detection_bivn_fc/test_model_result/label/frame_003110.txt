@@ -1,0 +1,4 @@
+# frame_003110.png
+# Format: class_id class_name confidence x1 y1 x2 y2
+
+2 Cover 0.9972 615 243 1182 1039
